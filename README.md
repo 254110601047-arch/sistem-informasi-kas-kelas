@@ -37,5 +37,8 @@ Cara Menjalankan
 6. Buka browser dan akses "http://localhost/WEB%20KAS%20KELAS/dashboard.php".
 
 Pengembang
+Nama: Ahnaf Maulana Candra Hernawan
+Nim: 254110601047
+Kelas: 3 Informatika B
 
 Proyek Sistem Informasi Kas Kelas.
