@@ -2,11 +2,11 @@
 class Database
 {
     private $db = "";
-    private $servername = "localhost";
-    private $username = "root";
-    private $password = "";
-    private $dbname = "kas_kelas";
-    private $port="3306";
+   private $servername = "HOST_DATABASE_ANDA";
+private $username = "USERNAME_DATABASE_ANDA";
+private $password = "PASSWORD_DATABASE_ANDA";
+private $dbname = "NAMA_DATABASE_ANDA";
+private $port = "3306";
 
     public function __construct()
     {
